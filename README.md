@@ -6,10 +6,15 @@
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Plugin-D97757)](https://github.com/joey114132/claude-robotics-skills)
 [![Skills](https://img.shields.io/badge/skills-24-brightgreen)](#the-skills)
 [![Sources verified](https://img.shields.io/badge/sources-live--checked-4CAF8E)](#why-youd-trust-it)
+[![GitHub stars](https://img.shields.io/github/stars/joey114132/claude-robotics-skills?style=flat)](https://github.com/joey114132/claude-robotics-skills/stargazers)
 
 **[Install](#install) · [The skills](#the-skills) · [Agents and teams](#agents-and-teams) · [How it works](#how-it-works) · [Why you'd trust it](#why-youd-trust-it) · [Third-party notices](#third-party-notices)**
 
 </div>
+
+Claude Code skills for engineers building robots, mostly on ROS 2. Describe your arm, mobile base, hand or fleet, and the matching skill answers with the textbook method first, then modern options checked against live sources in that same conversation, then a verdict and the strongest alternative. The collection has 24 skills: 18 domain advisors (from ROS 2 architecture and manipulators to legged, marine and medical robots), 2 tool skills for checking recorded robot data and diagnosing choppy video, 3 team skills for audits, autonomous fixes and preflight sheets, and one maintenance sweep.
+
+Install it with the two commands in [Install](#install). Star this repo if you found it useful.
 
 ---
 
