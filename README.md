@@ -12,9 +12,9 @@
 
 </div>
 
-Claude Code skills for engineers building robots, mostly on ROS 2. Describe your arm, mobile base, hand or fleet, and the matching skill answers with the textbook method first, then modern options checked against live sources in that same conversation, then a verdict and the strongest alternative. The collection has 24 skills: 18 domain advisors (from ROS 2 architecture and manipulators to legged, marine and medical robots), 2 tool skills for recorded-episode health and video relay judder, 3 team skills for audits, autonomous fixes and preflight sheets, and one maintenance sweep.
+Claude Code skills for engineers building robots, mostly on ROS 2. Describe your arm, mobile base, hand or fleet, and the matching skill answers with the textbook method first, then modern options checked against live sources in that same conversation, then a verdict and the strongest alternative. The collection has 24 skills: 18 domain advisors (from ROS 2 architecture and manipulators to legged, marine and medical robots), 2 tool skills for checking recorded robot data and diagnosing choppy video, 3 team skills for audits, autonomous fixes and preflight sheets, and one maintenance sweep.
 
-Install it with the two commands in [Install](#install). If it saves you from a stale-library detour, a star helps other robotics developers find it.
+Install it with the two commands in [Install](#install). Star this repo if you found it useful.
 
 ---
 
